@@ -1,0 +1,8 @@
+Project Fitness v5.0 — GitHub Pages migration
+1. Back up your old app on iPhone: More > Export JSON backup.
+2. Extract this ZIP and upload its CONTENTS to the root of your public project-fitness repository. Do not upload the ZIP itself or your private backup.
+3. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+4. Visit the Pages URL in Safari, confirm v5.0, add to Home Screen.
+5. In the installed new app: More > Import JSON backup; choose your previous backup and confirm.
+6. Check your data before removing the old app. Keep the backup privately.
+See README.md for details and limitations.
