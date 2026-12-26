@@ -1,6 +1,6 @@
 const PREFIX='project-fitness:'+self.registration.scope+':';
-const CACHE=PREFIX+'v5.0';
-const ASSETS=['./','./index.html','./app.js?v=5.0','./scanner.js?v=5.0','./imports.js?v=5.0','./xlsx-import.js?v=5.0','./screenshot-import.js?v=5.0','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png'];
+const CACHE=PREFIX+'v5.1';
+const ASSETS=['./','./index.html','./app.js?v=5.1','./scanner.js?v=5.1','./imports.js?v=5.1','./xlsx-import.js?v=5.1','./screenshot-import.js?v=5.1','./strong-import.js?v=5.1','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{
   const cache=await caches.open(CACHE);
   await cache.addAll(ASSETS.map(path=>new Request(new URL(path,self.registration.scope),{cache:'reload'})));

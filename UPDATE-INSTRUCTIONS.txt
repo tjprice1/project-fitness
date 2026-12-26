@@ -1,8 +1,8 @@
-Project Fitness v5.0 — GitHub Pages migration
-1. Back up your old app on iPhone: More > Export JSON backup.
-2. Extract this ZIP and upload its CONTENTS to the root of your public project-fitness repository. Do not upload the ZIP itself or your private backup.
-3. Settings > Pages > Deploy from a branch > main > / (root) > Save.
-4. Visit the Pages URL in Safari, confirm v5.0, add to Home Screen.
-5. In the installed new app: More > Import JSON backup; choose your previous backup and confirm.
-6. Check your data before removing the old app. Keep the backup privately.
-See README.md for details and limitations.
+Project Fitness v5.1 — Strong CSV import
+1. On your existing app, More > Export JSON backup. Keep it privately.
+2. Extract this ZIP. Go to https://github.com/tjprice1/project-fitness.
+3. Add file > Upload files. Upload the extracted app files to the root (not the ZIP). Commit to main; retain the existing Pages settings.
+4. Wait for deployment, then reopen https://tjprice1.github.io/project-fitness/ or the installed app. Check v5.1. If needed close/reopen; do not clear website data.
+5. In Strong export workout data as CSV. In Project Fitness: Train > Import Strong workouts > select kg/lb > choose the CSV > preview > Import.
+6. Progress > Gym performance: select exercise, metric and period.
+Existing same-site records remain local; only restore backup if needed. Never upload personal CSV or backup files to GitHub. See README.md.
